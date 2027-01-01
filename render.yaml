@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: eventre-event-site
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeployTrigger: commit
+    envVars:
+      - key: DB_NAME
+        value: event
+      - key: DB_USER
+        value: portfolio
+      - key: DB_PASSWORD
+        generateValue: true
