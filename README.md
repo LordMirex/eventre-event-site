@@ -1,6 +1,8 @@
 # Eventre — Event & Festival Website
 
-Eventre is an event website for a music festival. It has a landing page, speakers/artists, event, news, and contact pages. Built in 2025 as a learning project. This one is a work in progress.
+> **Course project:** I built this in 2025 as a course project while learning web development. It is for learning and reference only. Do not use it in production.
+
+Eventre is an event website for a music festival. It has a landing page, speakers/artists, event, news, and contact pages. Built in 2025 as a course project. This one is a work in progress.
 
 ## Pages
 
@@ -40,5 +42,5 @@ Eventre is an event website for a music festival. It has a landing page, speaker
 
 ## Notes
 
-- This is a learning project from 2025. Keep it as a reference; do not deploy it as-is.
+- This is a course project from 2025. Keep it as a reference; do not deploy it as-is.
 - The Google Maps key that came with the original theme was removed before publishing.
